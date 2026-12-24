@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "NUL 防护",
+    "description": "在工具输出和用户输入进入模型前移除 U+0000，并修复已被 NUL 污染的活跃会话。",
+    "detail": "docs/DETAIL.md"
+  }
+}

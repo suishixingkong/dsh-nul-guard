@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "NUL guard",
+    "description": "Removes U+0000 from tool output and user input before it reaches the model, and repairs poisoned live sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}

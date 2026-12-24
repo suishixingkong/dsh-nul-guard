@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-nul-guard
+      name: dsh-nul-guard
+      config: {}
